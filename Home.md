@@ -1,0 +1,1 @@
+[![Build Status](https://devops.xlabs.com/DefaultCollection/CoreTeamProject/_apis/build/status/Xledger%20Dev%20Build%20-%20OSL5?branchName=master)](https://devops.xlabs.com/DefaultCollection/CoreTeamProject/_build/latest?definitionId=30&branchName=master)
